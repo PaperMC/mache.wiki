@@ -49,3 +49,14 @@ The Mâché tooling provides some automation for the process of handling new ver
  5. The patches should be applied with `./gradlew setup` and any patch failures should be fixed.
 
 It is acceptable to commit and push the new branch as-is after step 3, to allow the patches to be fixed at a later time, if necessary. This will simply prevent the project from building, which will prevent any artifacts from being published.
+
+# Artifact releases
+
+Mache artifacts should never be published manually. The GitHub Action config which handles the release has some pre-release checks it runs to make sure every release we publish is stable and high quality. This can be found at `.github/workflows/deploy.yml`.
+
+The requirements for publishing an artifact are:
+ 1. No `SNAPSHOT` versions are used in the version config. Build tool dependencies used for the process of remapping and decompiling must be stable releases, or our published artifact will not be a stable release. Mache does not produce `SNAPSHOT` builds.
+ 2. All patches must apply cleanly.
+ 3. After patches are applied the sources must compile.
+
+The release GitHub Actions workflow will refuse to deploy if any of the above requirements are not met.
