@@ -29,7 +29,7 @@ Branches should maintain linear history when possible:
 
 This means merges will only happen in the "upward" direction - that is, from branches for older versions into branches for newer versions. This is only to apply changes to things such as the Gradle build config, GitHub Actions config, readme, etc.
 
-Any changes to the version build definition itself (either the patches in `versions/<ver>/patches` or `versions/<ver>/build.gradle.kts` must only ever be made as independent commits to their individual branches.
+Any changes to the version build definition itself (either the patches in `versions/<ver>/patches` or `versions/<ver>/build.gradle.kts`) must only ever be made as independent commits to their individual branches.
 
 # Creating a new branch
 
