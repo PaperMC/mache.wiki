@@ -4,7 +4,7 @@ The Mâché repo will strictly adhere to these rules in terms of how branching i
 
 # Branch Names
 
-The primary branch will always be the current release version. This mean the primary branch will always match the pattern [`ver\/\d+.\d+(:?\.\d+)?`](https://regex101.com/r/kWKDBC/1).
+The primary branch will always be the current release version. This means the primary branch will always match the pattern [`ver\/\d+.\d+(:?\.\d+)?`](https://regex101.com/r/kWKDBC/1).
 
 Snapshots will use the branch name format `snap/<version>`, and all other versions (including pre-release and release candidate versions) will use the branch name format `ver/<version>`.
 
