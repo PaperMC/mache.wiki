@@ -48,7 +48,8 @@ The Mâché tooling provides some automation for the process of handling new ver
  4. The build config changes in `versions/<new_version>/build.gradle.kts` should be updated accordingly if there are new mappings available.
  5. The patches should be applied with `./gradlew setup` and any patch failures should be fixed.
 
-It is acceptable to commit and push the new branch as-is after step 3, to allow the patches to be fixed at a later time, if necessary. This will simply prevent the project from building, which will prevent any artifacts from being published.
+It is recommended to commit and push the new branch as-is after step 3, to allow the patches to be fixed at a later time, if necessary, and to make sure the moving of files is properly recognized by Git. 
+The GitHub Action will only publish an artifact when the patches applied cleanly and no compile errors are left (see more below).
 
 # Artifact releases
 
