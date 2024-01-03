@@ -3,7 +3,7 @@
 This repo will only have a single version per branch, but it's made to be able to support multiple versions at once.
 This makes it easy to compare multiple versions, as well as comparing tooling changes against the same version.
 
-You can open any published alongside any currently open versions with the `open` command:
+You can open any published version alongside any currently open versions with the `open` command:
 
 ```sh
 ./gradlew open --ver={version_name}
