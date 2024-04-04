@@ -10,9 +10,9 @@ Set up all present versions:
 
 Set up a specific version:
 ```sh
-./gradlew :versions:{dir_name}:setup
+./gradlew :versions:{version_name}:setup
 # For example:
-./gradlew :versions:1.20.1:setup
+./gradlew :versions:v1_20_4:setup
 ```
 
 Patches
@@ -20,9 +20,9 @@ Patches
 
 If you make changes, you can re-build patches with:
 ```sh
-./gradlew :versions:{dir_name}:rebuildPatches
+./gradlew :versions:{version_name}:rebuildPatches
 # For example:
-./gradlew :versions:1.20.1:rebuildPatches
+./gradlew :versions:v1_20_4:rebuildPatches
 ```
 
 You may notice that the source set directory for each version is also its own tiny git repository. This repo is not used
